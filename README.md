@@ -47,7 +47,6 @@ This project predicts whether a telecom customer is likely to leave the company 
 
 ## Future Improvements
 - Hyperparameter tuning using GridSearchCV.
-- Cross-validation.
 - Comparing Decision Tree with Random Forest and other classification algorithms.
 - Improving churn detection performance.
 
